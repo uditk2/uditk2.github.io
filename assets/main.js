@@ -62,8 +62,8 @@
     // Each role carries its own tail, so every combination reads as a full sentence.
     var phrases = [
       ["Founder", "who ships end\u2011to\u2011end."],
-      ["Principal Engineer", "who still writes the code."],
-      ["Game maker", "who ships to the browser."],
+      ["Learner", "who never stops."],
+      ["Builder", "who gets his hands dirty and tries new ideas."],
       ["Marketer in training", "learning distribution in public."]
     ];
     if (reduceMotion) { el.textContent = phrases[0][0]; el.style.borderRight = "none"; return; }
