@@ -62,8 +62,8 @@ Direct, builder-first, lightly contrarian, no fluff. Mirrors Udit's own LinkedIn
    end-to-end*, *Bring enterprise-grade depth*. Each with a short proof line.
 4. **Selected work** (the core, card grid):
    - **Seerly** — AI visibility / GEO platform (flagship). → seerly.app
-   - **SlayFit** — free browser games: webcam AR games plus keyboard/touch HTML5 games
-     (Puliya, Relic Hunter), multilingual. → slayfit.fun
+   - **GamesWeb** — free browser games: webcam AR games plus keyboard/touch HTML5 games
+     (Puliya, Flyaway Twins), multilingual. → gamesweb.fun
    - **Relic Hunter** — 3D maze-runner, going to CrazyGames.
    - **Project Inbox** — open source local email client for multiple Resend accounts.
    - **Call Recorder for Google Meet** — on-device Chrome extension, live on the Web Store.
