@@ -64,7 +64,6 @@ Direct, builder-first, lightly contrarian, no fluff. Mirrors Udit's own LinkedIn
    - **Seerly** — AI visibility / GEO platform (flagship). → seerly.app
    - **GamesWeb** — free browser games: webcam AR games plus keyboard/touch HTML5 games
      (Puliya, Flyaway Twins), multilingual. → gamesweb.fun
-   - **Relic Hunter** — 3D maze-runner, going to CrazyGames.
    - **Project Inbox** — open source local email client for multiple Resend accounts.
    - **Call Recorder for Google Meet** — on-device Chrome extension, live on the Web Store.
    - **AI / ML experiments** — agents, SLM-RL extraction, VLM playground, transformer study.
